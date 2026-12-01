@@ -1,0 +1,4 @@
+[submodule "KernelSU"]
+	path = KernelSU
+	url = https://git.zako.shirkneko.top:20004/shirkneko/SukiSU
+	branch = builtin
